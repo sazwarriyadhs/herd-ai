@@ -57,3 +57,12 @@ logs/
 # Temporary
 .tmp/
 .temp/
+
+oracle/.env
+
+# Local tooling and backups
+.refact/
+backups/
+
+# TypeScript build cache
+*.tsbuildinfo
